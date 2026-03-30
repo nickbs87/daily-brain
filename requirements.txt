@@ -1,0 +1,10 @@
+gspread
+google-auth
+python-dotenv
+requests
+pandas
+yfinance
+markdown
+weasyprint
+openpyxl
+google-genai
